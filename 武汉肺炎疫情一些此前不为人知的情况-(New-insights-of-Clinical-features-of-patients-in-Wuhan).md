@@ -97,5 +97,17 @@
 解语：
 考虑到春节期间流出武汉的500万人口，实际肺炎灾情的确需要我们引起足够的重视和防御。这不仅是一场疫情，也是**社会道德的洗礼**。酿成如今灾难不仅是个别官员的责任，也不单是偷吃野生动物的人的责任，我们每一个中国公民都应该反思自己的所作所为，同时一起为救灾援助尽一份力！
 
-## ❤️ The world needs is love and sharing only! 
+## ❤️ The world needs love and sharing! 
 
+
+***
+
+Contributions welcome! 
+including:
+1. Real-time data generation 
+2. Statistical model building & Statistical reference 
+3. Real-time data and model visualization 
+4. Article writing for insights sharing! (English or Chinese)
+
+Email: yjin5856@uni.sydney.edu.au
+Wechat: A570281374
