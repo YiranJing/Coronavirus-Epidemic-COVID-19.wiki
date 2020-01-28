@@ -1,6 +1,7 @@
 # 解开武汉肺炎疫情一些此前不为人知的情况
 # New insights of Clinical features of patients in Wuhan
 #### Author: Yiran Jing
+#### Date: Jan 28
 #### Key reference: 
 1. [Clinical features of patients infected with 2019 novel coronavirus in Wuhan, China](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext)
 2. [新聞拍案驚奇 大宇](https://www.youtube.com/watch?v=a1hsoDKgNgY&t=135s)
