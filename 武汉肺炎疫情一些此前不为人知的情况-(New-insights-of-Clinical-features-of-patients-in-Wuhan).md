@@ -4,7 +4,7 @@
 #### Key reference: 
 1. [Clinical features of patients infected with 2019 novel coronavirus in Wuhan, China](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30183-5/fulltext)
 2. [新聞拍案驚奇 大宇](https://www.youtube.com/watch?v=a1hsoDKgNgY&t=135s)
-
+3. [试剂盒供不应求，武汉新型冠状病毒肺炎确诊之难](https://mp.weixin.qq.com/s/Jazc0sbrp8ozVScWm3ksfQ)
 把论文收到的肺炎相关信息公布给大家。详情可点击youtuber视频查看。
 
 ***
