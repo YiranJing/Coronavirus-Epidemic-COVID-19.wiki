@@ -1,6 +1,10 @@
+#### Reference
+https://mp.weixin.qq.com/s/XXfsnuz1--ySFdSGRW3txg
+
+
 ### The SIR model
 
-- S for the number susceptible
+- S for the number susceptible,指未得病者，但缺乏免疫能力，与感病者接触后容易受到感染。
 - I for the number of infectious
 - R for the number recovered
 - N the constancy of population
